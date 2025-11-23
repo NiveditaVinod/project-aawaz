@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Project Aawaz</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app-frame">
+    <!-- Animated header -->
+    <header class="hero-header">
+      <div class="hero-left">
+        <div class="hero-badge">Maternal Health AI</div>
+        <h1>Project Aawaz</h1>
+        <p class="hero-subtitle">
+          A multilingual, voice-first assistant that helps pregnant women and health workers
+          get simple, trusted guidance in their own language.
+        </p>
+      </div>
+      <div class="hero-right">
+        <div class="pregnant-illustration">
+          <div class="mother">
+            <div class="belly-pulse"></div>
+          </div>
+          <p class="hero-tagline">Your friendly companion during pregnancy 🤰</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-layout">
+      <!-- LEFT: Topics & reminders -->
+      <aside class="side-panel">
+        <h2 class="side-title">Quick Topics</h2>
+        <button class="topic-btn" data-question="danger signs in pregnancy">
+          ⚠️ Danger Signs
+        </button>
+        <button class="topic-btn" data-question="fever during pregnancy what to do">
+          🤒 Fever & Infection
+        </button>
+        <button class="topic-btn" data-question="what food should a pregnant woman eat">
+          🍎 Nutrition
+        </button>
+        <button class="topic-btn" data-question="when should I go for pregnancy checkup">
+          🩺 Doctor Visits
+        </button>
+        <button class="topic-btn" data-question="how to take care of newborn baby after birth">
+          👶 Newborn Care
+        </button>
+
+        <div class="side-divider"></div>
+
+        <h3 class="side-subheading">Daily Care Reminders</h3>
+        <ul class="reminder-list">
+          <li>💧 Drink 8–10 glasses of clean water.</li>
+          <li>💊 Take iron / calcium tablets as advised.</li>
+          <li>🚶‍♀️ Do light walking if your doctor agrees.</li>
+          <li>😴 Sleep well and avoid heavy stress.</li>
+        </ul>
+      </aside>
+
+      <!-- RIGHT: Chat interface -->
+      <section class="chat-section">
+        <div id="chat-window" class="chat-window">
+          <!-- Messages will appear here -->
+        </div>
+
+        <div id="typing-indicator" class="typing-indicator hidden">
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="typing-text">Aawaz is thinking…</span>
+        </div>
+
+        <div class="input-area">
+          <textarea
+            id="question"
+            class="input-box"
+            placeholder="Type or speak your question… you can use English, Hindi, Kannada, Malayalam or Hinglish."
+          ></textarea>
+
+          <div class="button-row">
+            <button id="ask-btn" class="btn primary">Ask Aawaz</button>
+            <button id="mic-btn" class="btn secondary">🎙 Speak</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Floating reminder popups -->
+    <div id="popup-container" class="popup-container"></div>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

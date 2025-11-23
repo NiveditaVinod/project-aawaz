@@ -1,0 +1,54 @@
+{
+  "en": [
+    {
+      "topic": "Danger Signs",
+      "keywords": ["danger", "bleeding", "pain", "headache", "swelling"],
+      "answer": "⚠️ Danger signs during pregnancy include heavy bleeding, strong pain, fever, swelling, blurred vision or fits. Go to the hospital immediately."
+    },
+    {
+      "topic": "Fever",
+      "keywords": ["fever", "temperature", "infection"],
+      "answer": "🤒 If a pregnant woman has fever, she must rest, drink clean water and visit the nearest clinic because fever may indicate an infection."
+    }
+  ],
+
+  "hi": [
+    {
+      "topic": "Khatre ke sanket",
+      "keywords": ["khatra", "khatarnaak", "dard", "rakth", "soojan"],
+      "answer": "⚠️ गर्भावस्था में भारी रक्तस्राव, तेज पेट दर्द, तेज बुखार, चेहरे या हाथों में सूजन, धुंधला दिखना या फिट आना खतरनाक संकेत हैं। तुरंत हॉस्पिटल जाएँ।"
+    },
+    {
+      "topic": "Bukhar",
+      "keywords": ["bukhar", "tap", "infection"],
+      "answer": "🤒 गर्भवती महिला को बुखार है तो आराम करें, साफ पानी पिएँ और नज़दीकी स्वास्थ्य केंद्र में तुरंत दिखाएँ।"
+    }
+  ],
+
+  "kn": [
+    {
+      "topic": "Aapathkaala Suchnegala",
+      "keywords": ["apakara", "rauchi", "novu", "sujike"],
+      "answer": "⚠️ ಗರ್ಭಾವಸ್ಥೆಯಲ್ಲಿ ಹೆಚ್ಚು ರಕ್ತಸ್ರಾವ, ತೀವ್ರ ನೋವು, ಜ್ವರ, ಮುಖ/ಕೈಗಳಲ್ಲಿ ಊತ, ಸ್ಪಷ್ಟವಾಗಿ ಕಾಣದಿರುವುದು ಅಪಾಯ ಸೂಚನೆಗಳು. ತಕ್ಷಣ ಆಸ್ಪತ್ರೆ ಭೇಟಿ ಮಾಡಿ."
+    },
+    {
+      "topic": "Jwara",
+      "keywords": ["jwara", "kaayile", "bisi"],
+      "answer": "🤒 ಗರ್ಭಿಣಿಗೆ ಜ್ವರವಿದ್ದರೆ ವಿಶ್ರಾಂತಿ, ಶುದ್ಧ ನೀರು ಮತ್ತು ಹತ್ತಿರದ ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ತಕ್ಷಣ ಪರೀಕ್ಷೆ ಮಾಡಿಸಬೇಕು."
+    }
+  ],
+
+  "ml": [
+    {
+      "topic": "Apadhilakkukal",
+      "keywords": ["apakam", "rudhiram", "vedana", "soojam"],
+      "answer": "⚠️ ഗർഭകാലത്ത് കൂടുതൽ രക്തസ്രാവം, ശക്തമായ വയറുവേദന, പനി, മുഖം/കൈകൾ വീർക്കുന്നത് അപകട ലക്ഷണങ്ങളാണ്. ഉടൻ ആശുപത്രിയിൽ പോകണം."
+    },
+    {
+      "topic": "Pani",
+      "keywords": ["pani", "vepam", "infection"],
+      "answer": "🤒 ഗർഭിണിക്ക് പനി ഉണ്ടെങ്കിൽ വിശ്രമം ആവശ്യമാണ്. ശുദ്ധജലം കുടിക്കുക, അടുത്തുള്ള ആശുപത്രിയിൽ ഉടൻ പരിശോധന നടത്തണം."
+    }
+  ]
+}
+
